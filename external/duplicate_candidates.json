@@ -1,0 +1,22 @@
+{
+  "source_tool": "artifact-reuse-scanner",
+  "generated_at": "2026-04-16T01:05:00+00:00",
+  "duplicate_candidates": [
+    {
+      "task_id": "task-upstream-dup-100",
+      "fingerprint": "fingerprint-dup-001",
+      "overlap_key": "auth-dedup-gate-v1",
+      "confidence": 0.97,
+      "match_reason": "near-identical-task-fingerprint",
+      "status": "rewarded"
+    },
+    {
+      "task_id": "task-upstream-dup-101",
+      "fingerprint": "fingerprint-nonmatch-777",
+      "overlap_key": "unrelated-work",
+      "confidence": 0.42,
+      "match_reason": "weak-keyword-overlap",
+      "status": "closed"
+    }
+  ]
+}

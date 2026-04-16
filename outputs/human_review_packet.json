@@ -1,0 +1,47 @@
+{
+  "schema_family": "human_review_packet",
+  "schema_version": "1.0",
+  "scenario_id": "unauthorized-contributor",
+  "decision": "hold_auth_review",
+  "reason_codes": [
+    "AUTH_STATUS_NOT_AUTHORIZED",
+    "AUTH_SCOPE_MISMATCH",
+    "AUTH_RISK_REVIEW_REQUIRED"
+  ],
+  "proposed_task": {
+    "schema_family": "proposed_task_spec",
+    "schema_version": "1.0",
+    "scenario_id": "unauthorized-contributor",
+    "task_id": "task-hold-001",
+    "task_type": "gate-build",
+    "title": "Issue an authorization-sensitive task",
+    "requested_scope": "dedup-gate",
+    "candidate_fingerprint": "fingerprint-auth-hold-001",
+    "overlap_key": "auth-review-gate-v1"
+  },
+  "authorization_snapshot": {
+    "schema_family": "contributor_authorization_snapshot",
+    "schema_version": "1.0",
+    "contributor_id": "contrib-002",
+    "authorization_status": "pending_review",
+    "authorized_scopes": [
+      "docs-only"
+    ],
+    "authorization_expires_at": "2026-08-01T00:00:00+00:00",
+    "risk_flags": [
+      "manual_screening_required"
+    ]
+  },
+  "recent_window_summary": {
+    "schema_family": "recent_rewarded_or_active_task_window",
+    "schema_version": "1.0",
+    "window_id": "window-002",
+    "window_start": "2026-04-10T00:00:00+00:00",
+    "window_end": "2026-04-16T00:00:00+00:00",
+    "recent_tasks": []
+  },
+  "duplicate_feed_summary": {
+    "source_tool": null,
+    "candidate_count": 0
+  }
+}

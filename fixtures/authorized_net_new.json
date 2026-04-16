@@ -1,0 +1,47 @@
+{
+  "contributor_authorization_snapshot": {
+    "schema_family": "contributor_authorization_snapshot",
+    "schema_version": "1.0",
+    "contributor_id": "contrib-001",
+    "authorization_status": "authorized",
+    "authorized_scopes": ["dedup-gate", "python-tooling"],
+    "authorization_expires_at": "2026-08-01T00:00:00+00:00",
+    "risk_flags": []
+  },
+  "proposed_task_spec": {
+    "schema_family": "proposed_task_spec",
+    "schema_version": "1.0",
+    "scenario_id": "authorized-net-new",
+    "task_id": "task-allow-001",
+    "task_type": "gate-build",
+    "title": "Build a cooldown-aware authorization gate",
+    "requested_scope": "dedup-gate",
+    "candidate_fingerprint": "fingerprint-net-new-001",
+    "overlap_key": "auth-dedup-gate-v1"
+  },
+  "recent_rewarded_or_active_task_window": {
+    "schema_family": "recent_rewarded_or_active_task_window",
+    "schema_version": "1.0",
+    "window_id": "window-001",
+    "window_start": "2026-04-10T00:00:00+00:00",
+    "window_end": "2026-04-16T00:00:00+00:00",
+    "recent_tasks": [
+      {
+        "task_id": "task-other-001",
+        "candidate_fingerprint": "fingerprint-other-001",
+        "overlap_key": "validator-benchmark-v1",
+        "status": "rewarded"
+      }
+    ]
+  },
+  "recent_refusal_or_load_snapshot": {
+    "schema_family": "recent_refusal_or_load_snapshot",
+    "schema_version": "1.0",
+    "snapshot_id": "load-001",
+    "snapshot_time": "2026-04-16T01:00:00+00:00",
+    "recent_refusal_count": 0,
+    "recent_no_response_count": 0,
+    "active_load_ratio": 0.4,
+    "cooldown_until": null
+  }
+}

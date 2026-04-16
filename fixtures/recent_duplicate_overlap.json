@@ -1,0 +1,48 @@
+{
+  "contributor_authorization_snapshot": {
+    "schema_family": "contributor_authorization_snapshot",
+    "schema_version": "1.0",
+    "contributor_id": "contrib-003",
+    "authorization_status": "authorized",
+    "authorized_scopes": ["dedup-gate", "python-tooling"],
+    "authorization_expires_at": "2026-08-01T00:00:00+00:00",
+    "risk_flags": []
+  },
+  "proposed_task_spec": {
+    "schema_family": "proposed_task_spec",
+    "schema_version": "1.0",
+    "scenario_id": "recent-duplicate-overlap",
+    "task_id": "task-suppress-001",
+    "task_type": "gate-build",
+    "title": "Issue an overlapping dedup gate task",
+    "requested_scope": "dedup-gate",
+    "candidate_fingerprint": "fingerprint-dup-001",
+    "overlap_key": "auth-dedup-gate-v1"
+  },
+  "recent_rewarded_or_active_task_window": {
+    "schema_family": "recent_rewarded_or_active_task_window",
+    "schema_version": "1.0",
+    "window_id": "window-003",
+    "window_start": "2026-04-10T00:00:00+00:00",
+    "window_end": "2026-04-16T00:00:00+00:00",
+    "recent_tasks": [
+      {
+        "task_id": "task-existing-dup-001",
+        "candidate_fingerprint": "fingerprint-existing-100",
+        "overlap_key": "auth-dedup-gate-v1",
+        "status": "active"
+      }
+    ]
+  },
+  "recent_refusal_or_load_snapshot": {
+    "schema_family": "recent_refusal_or_load_snapshot",
+    "schema_version": "1.0",
+    "snapshot_id": "load-003",
+    "snapshot_time": "2026-04-16T01:00:00+00:00",
+    "recent_refusal_count": 0,
+    "recent_no_response_count": 0,
+    "active_load_ratio": 0.45,
+    "cooldown_until": null
+  },
+  "duplicate_candidate_evidence_feed_path": "duplicate_candidates.json"
+}
